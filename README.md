@@ -15,9 +15,9 @@ the final report and the final presentation.
 
 ## Public links
 
-- **GitHub repository:** [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04)
+- **GitHub repository:** [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy)
 - **Project demo video:** [https://github.com/jingyuanchen11-coder/cisc7204-macao-pulse-team04/blob/main/project_media/Team-project-intro-team4.mp4](https://github.com/jingyuanchen11-coder/cisc7204-macao-pulse-team04/blob/main/project_media/Team-project-intro-team4.mp4)
-- **Zhou Zhifan individual story video:** [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4)
+- **Zhou Zhifan individual story video:** [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4)
 
 The repository and video are public. An offline copy is also included at
 `project_media/Team-project-intro-team4.mp4`.
