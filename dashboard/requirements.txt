@@ -1,0 +1,3 @@
+# The project's main requirements provide pandas.
+dash==4.4.1
+plotly==6.9.0

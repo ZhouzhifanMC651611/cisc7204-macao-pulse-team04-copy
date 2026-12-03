@@ -1,0 +1,211 @@
+period,category,value,status,source_sheet,source_cell,source_label,source_file,release_period
+2019Q1,adults_clothing,2528.0,numeric,1,C16,Adults' Clothing,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q1,communication_equipment,754.0,numeric,1,C23,Communication Equipment,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q1,cosmetics,877.0,numeric,1,C15,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q1,leather_goods,2782.0,numeric,1,C18,Leather Goods,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q1,motor_vehicles,534.0,numeric,1,C6,Motor Vehicles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q1,total,20464.0,numeric,1,C5,Total,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q1,watches_jewellery,4252.0,numeric,1,C21,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q2,adults_clothing,1951.0,numeric,1,D16,Adults' Clothing,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q2,communication_equipment,558.0,numeric,1,D23,Communication Equipment,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q2,cosmetics,797.0,numeric,1,D15,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q2,leather_goods,2358.0,numeric,1,D18,Leather Goods,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q2,motor_vehicles,638.0,numeric,1,D6,Motor Vehicles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q2,total,17885.0,numeric,1,D5,Total,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q2,watches_jewellery,3645.0,numeric,1,D21,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q3,adults_clothing,1934.0,numeric,1,E16,Adults' Clothing,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q3,communication_equipment,427.0,numeric,1,E23,Communication Equipment,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q3,cosmetics,876.0,numeric,1,E15,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q3,leather_goods,2360.0,numeric,1,E18,Leather Goods,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q3,motor_vehicles,565.0,numeric,1,E6,Motor Vehicles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q3,total,18091.0,numeric,1,E5,Total,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q3,watches_jewellery,3698.0,numeric,1,E21,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q4,adults_clothing,2489.0,numeric,1,F16,Adults' Clothing,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q4,communication_equipment,754.0,numeric,1,F23,Communication Equipment,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q4,cosmetics,1014.0,numeric,1,F15,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q4,leather_goods,2779.0,numeric,1,F18,Leather Goods,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q4,motor_vehicles,654.0,numeric,1,F6,Motor Vehicles,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q4,total,20748.0,numeric,1,F5,Total,retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2019Q4,watches_jewellery,4254.0,numeric,1,F21,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2020_Q4.xls,2020Q4
+2020Q1,adults_clothing,1180.0,numeric,1,C17,Adults' Clothing,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q1,communication_equipment,396.0,numeric,1,C24,Communication Equipment,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q1,cosmetics,465.0,numeric,1,C16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q1,leather_goods,1362.0,numeric,1,C19,Leather Goods,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q1,motor_vehicles,409.0,numeric,1,C7,Motor Vehicles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q1,total,11164.0,numeric,1,C6,Total,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q1,watches_jewellery,1790.0,numeric,1,C22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q2,adults_clothing,558.0,numeric,1,D17,Adults' Clothing,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q2,communication_equipment,153.0,numeric,1,D24,Communication Equipment,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q2,cosmetics,272.0,numeric,1,D16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q2,leather_goods,639.0,numeric,1,D19,Leather Goods,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q2,motor_vehicles,409.0,numeric,1,D7,Motor Vehicles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q2,total,6899.0,numeric,1,D6,Total,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q2,watches_jewellery,471.0,numeric,1,D22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q3,adults_clothing,669.0,numeric,1,E17,Adults' Clothing,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q3,communication_equipment,193.0,numeric,1,E24,Communication Equipment,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q3,cosmetics,334.0,numeric,1,E16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q3,leather_goods,1057.0,numeric,1,E19,Leather Goods,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q3,motor_vehicles,566.0,numeric,1,E7,Motor Vehicles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q3,total,8968.0,numeric,1,E6,Total,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q3,watches_jewellery,1118.0,numeric,1,E22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q4,adults_clothing,1784.0,numeric,1,F17,Adults' Clothing,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q4,communication_equipment,767.0,numeric,1,F24,Communication Equipment,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q4,cosmetics,619.0,numeric,1,F16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q4,leather_goods,3315.0,numeric,1,F19,Leather Goods,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q4,motor_vehicles,687.0,numeric,1,F7,Motor Vehicles,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q4,total,18194.0,numeric,1,F6,Total,retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2020Q4,watches_jewellery,3894.0,numeric,1,F22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2021_Q4.xls,2021Q4
+2021Q1,adults_clothing,1695.0,numeric,1,C17,Adults' Clothing,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q1,communication_equipment,1119.0,numeric,1,C24,Communication Equipment,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q1,cosmetics,620.0,numeric,1,C16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q1,leather_goods,3412.0,numeric,1,C19,Leather Goods,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q1,motor_vehicles,575.0,numeric,1,C7,Motor Vehicles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q1,total,18761.0,numeric,1,C6,Total,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q1,watches_jewellery,3998.0,numeric,1,C22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q2,adults_clothing,1738.0,numeric,1,D17,Adults' Clothing,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q2,communication_equipment,856.0,numeric,1,D24,Communication Equipment,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q2,cosmetics,683.0,numeric,1,D16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q2,leather_goods,3858.0,numeric,1,D19,Leather Goods,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q2,motor_vehicles,505.0,numeric,1,D7,Motor Vehicles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q2,total,20713.0,numeric,1,D6,Total,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q2,watches_jewellery,4982.0,numeric,1,D22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q3,adults_clothing,1096.0,numeric,1,E17,Adults' Clothing,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q3,communication_equipment,614.0,numeric,1,E24,Communication Equipment,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q3,cosmetics,516.0,numeric,1,E16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q3,leather_goods,2867.0,numeric,1,E19,Leather Goods,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q3,motor_vehicles,425.0,numeric,1,E7,Motor Vehicles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q3,total,15980.0,numeric,1,E6,Total,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q3,watches_jewellery,3447.0,numeric,1,E22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q4,adults_clothing,1555.0,numeric,1,F17,Adults' Clothing,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q4,communication_equipment,861.0,numeric,1,F24,Communication Equipment,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q4,cosmetics,597.0,numeric,1,F16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q4,leather_goods,3332.0,numeric,1,F19,Leather Goods,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q4,motor_vehicles,578.0,numeric,1,F7,Motor Vehicles,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q4,total,18636.0,numeric,1,F6,Total,retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2021Q4,watches_jewellery,4059.0,numeric,1,F22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2022_Q4.xls,2022Q4
+2022Q1,adults_clothing,1488.0,numeric,1,C17,Adults' Clothing,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q1,communication_equipment,1230.0,numeric,1,C24,Communication Equipment,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q1,cosmetics,521.0,numeric,1,C16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q1,leather_goods,3700.0,numeric,1,C19,Leather Goods,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q1,motor_vehicles,430.0,numeric,1,C7,Motor Vehicles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q1,total,18563.0,numeric,1,C6,Total,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q1,watches_jewellery,3898.0,numeric,1,C22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q2,adults_clothing,833.0,numeric,1,D17,Adults' Clothing,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q2,communication_equipment,632.0,numeric,1,D24,Communication Equipment,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q2,cosmetics,486.0,numeric,1,D16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q2,leather_goods,2345.0,numeric,1,D19,Leather Goods,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q2,motor_vehicles,380.0,numeric,1,D7,Motor Vehicles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q2,total,13133.0,numeric,1,D6,Total,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q2,watches_jewellery,2497.0,numeric,1,D22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q3,adults_clothing,687.0,numeric,1,E17,Adults' Clothing,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q3,communication_equipment,377.0,numeric,1,E24,Communication Equipment,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q3,cosmetics,395.0,numeric,1,E16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q3,leather_goods,1610.0,numeric,1,E19,Leather Goods,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q3,motor_vehicles,460.0,numeric,1,E7,Motor Vehicles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q3,total,11210.0,numeric,1,E6,Total,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q3,watches_jewellery,2288.0,numeric,1,E22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q4,adults_clothing,1136.0,numeric,1,F17,Adults' Clothing,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q4,communication_equipment,789.0,numeric,1,F24,Communication Equipment,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q4,cosmetics,512.0,numeric,1,F16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q4,leather_goods,2542.0,numeric,1,F19,Leather Goods,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q4,motor_vehicles,507.0,numeric,1,F7,Motor Vehicles,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q4,total,14790.0,numeric,1,F6,Total,retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2022Q4,watches_jewellery,2889.0,numeric,1,F22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2023_Q4.xls,2023Q4
+2023Q1,adults_clothing,1883.0,numeric,1,C17,Adults' Clothing,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q1,communication_equipment,859.0,numeric,1,C24,Communication Equipment,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q1,cosmetics,714.0,numeric,1,C16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q1,leather_goods,5573.0,numeric,1,C19,Leather Goods,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q1,motor_vehicles,470.0,numeric,1,C7,Motor Vehicles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q1,total,23665.0,numeric,1,C6,Total,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q1,watches_jewellery,5959.0,numeric,1,C22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q2,adults_clothing,1626.0,numeric,1,D17,Adults' Clothing,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q2,communication_equipment,471.0,numeric,1,D24,Communication Equipment,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q2,cosmetics,622.0,numeric,1,D16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q2,leather_goods,4762.0,numeric,1,D19,Leather Goods,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q2,motor_vehicles,508.0,numeric,1,D7,Motor Vehicles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q2,total,21025.0,numeric,1,D6,Total,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q2,watches_jewellery,5104.0,numeric,1,D22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q3,adults_clothing,1472.0,numeric,1,E17,Adults' Clothing,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q3,communication_equipment,435.0,numeric,1,E24,Communication Equipment,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q3,cosmetics,589.0,numeric,1,E16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q3,leather_goods,4243.0,numeric,1,E19,Leather Goods,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q3,motor_vehicles,495.0,numeric,1,E7,Motor Vehicles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q3,total,19628.0,numeric,1,E6,Total,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q3,watches_jewellery,4929.0,numeric,1,E22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q4,adults_clothing,1728.0,numeric,1,F17,Adults' Clothing,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q4,communication_equipment,699.0,numeric,1,F24,Communication Equipment,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q4,cosmetics,601.0,numeric,1,F16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q4,leather_goods,4324.0,numeric,1,F19,Leather Goods,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q4,motor_vehicles,550.0,numeric,1,F7,Motor Vehicles,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q4,total,20249.0,numeric,1,F6,Total,retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2023Q4,watches_jewellery,4792.0,numeric,1,F22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2024_Q4.xlsx,2024Q4
+2024Q1,adults_clothing,1842.0,numeric,1,C17,Adults' Clothing,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q1,communication_equipment,491.0,numeric,1,C24,Communication Equipment,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q1,cosmetics,701.0,numeric,1,C16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q1,leather_goods,4577.0,numeric,1,C19,Leather Goods,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q1,motor_vehicles,443.0,numeric,1,C7,Motor Vehicles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q1,total,20694.0,numeric,1,C6,Total,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q1,watches_jewellery,4848.0,numeric,1,C22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q2,adults_clothing,1279.0,numeric,1,D17,Adults' Clothing,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q2,communication_equipment,315.0,numeric,1,D24,Communication Equipment,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q2,cosmetics,527.0,numeric,1,D16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q2,leather_goods,3329.0,numeric,1,D19,Leather Goods,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q2,motor_vehicles,562.0,numeric,1,D7,Motor Vehicles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q2,total,16191.0,numeric,1,D6,Total,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q2,watches_jewellery,3489.0,numeric,1,D22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q3,adults_clothing,1489.0,numeric,1,E17,Adults' Clothing,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q3,communication_equipment,530.0,numeric,1,E24,Communication Equipment,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q3,cosmetics,452.0,numeric,1,E16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q3,leather_goods,3117.0,numeric,1,E19,Leather Goods,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q3,motor_vehicles,699.0,numeric,1,E7,Motor Vehicles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q3,total,16586.0,numeric,1,E6,Total,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q3,watches_jewellery,3405.0,numeric,1,E22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q4,adults_clothing,1799.0,numeric,1,F17,Adults' Clothing,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q4,communication_equipment,732.0,numeric,1,F24,Communication Equipment,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q4,cosmetics,568.0,numeric,1,F16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q4,leather_goods,3569.0,numeric,1,F19,Leather Goods,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q4,motor_vehicles,644.0,numeric,1,F7,Motor Vehicles,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q4,total,18439.0,numeric,1,F6,Total,retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2024Q4,watches_jewellery,3779.0,numeric,1,F22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2025_Q4.xls,2025Q4
+2025Q1,adults_clothing,1674.0,numeric,1,C17,Adults' Clothing,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q1,communication_equipment,448.0,numeric,1,C24,Communication Equipment,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q1,cosmetics,544.0,numeric,1,C16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q1,leather_goods,3470.0,numeric,1,C19,Leather Goods,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q1,motor_vehicles,496.0,numeric,1,C7,Motor Vehicles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q1,total,17584.0,numeric,1,C6,Total,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q1,watches_jewellery,4008.0,numeric,1,C22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q2,adults_clothing,1313.0,numeric,1,D17,Adults' Clothing,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q2,communication_equipment,297.0,numeric,1,D24,Communication Equipment,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q2,cosmetics,508.0,numeric,1,D16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q2,leather_goods,3184.0,numeric,1,D19,Leather Goods,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q2,motor_vehicles,545.0,numeric,1,D7,Motor Vehicles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q2,total,16023.0,numeric,1,D6,Total,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q2,watches_jewellery,3580.0,numeric,1,D22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2025Q3,adults_clothing,1387.0,numeric,1,E17,Adults' Clothing,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q3,communication_equipment,489.0,numeric,1,E24,Communication Equipment,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q3,cosmetics,551.0,numeric,1,E16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q3,leather_goods,2984.0,numeric,1,E19,Leather Goods,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q3,motor_vehicles,500.0,numeric,1,E7,Motor Vehicles,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q3,total,16764.0,numeric,1,E6,Total,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q3,watches_jewellery,3919.0,numeric,1,E22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q4,adults_clothing,1812.0,numeric,1,F17,Adults' Clothing,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q4,communication_equipment,1070.0,numeric,1,F24,Communication Equipment,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q4,cosmetics,612.0,numeric,1,F16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q4,leather_goods,3455.0,numeric,1,F19,Leather Goods,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q4,motor_vehicles,586.0,numeric,1,F7,Motor Vehicles,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q4,total,19335.0,numeric,1,F6,Total,retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2025Q4,watches_jewellery,4908.0,numeric,1,F22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2026_Q1.xlsx,2026Q1
+2026Q1,adults_clothing,1926.0,numeric,1,F17,Adults' Clothing,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q1,communication_equipment,859.0,numeric,1,F24,Communication Equipment,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q1,cosmetics,695.0,numeric,1,F16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q1,leather_goods,4167.0,numeric,1,F19,Leather Goods,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q1,motor_vehicles,504.0,numeric,1,F7,Motor Vehicles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q1,total,21433.0,numeric,1,F6,Total,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q1,watches_jewellery,6093.0,numeric,1,F22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q2,adults_clothing,1347.0,numeric,1,G17,Adults' Clothing,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q2,communication_equipment,547.0,numeric,1,G24,Communication Equipment,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q2,cosmetics,688.0,numeric,1,G16,Cosmetics & Sanitary Articles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q2,leather_goods,3282.0,numeric,1,G19,Leather Goods,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q2,motor_vehicles,551.0,numeric,1,G7,Motor Vehicles,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q2,total,17964.0,numeric,1,G6,Total,retail/E_INCR_FR_2026_Q2.xlsx,2026Q2
+2026Q2,watches_jewellery,4962.0,numeric,1,G22,"Watches, Clocks & Jewellery",retail/E_INCR_FR_2026_Q2.xlsx,2026Q2

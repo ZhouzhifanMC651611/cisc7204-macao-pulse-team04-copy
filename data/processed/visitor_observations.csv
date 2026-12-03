@@ -1,0 +1,721 @@
+period,category,value,status,source_sheet,source_cell,source_label,source_file,release_period
+2019-01,total,3425126.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-01,mainland_china,2504494.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-01,hong_kong,533740.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-01,taiwan,86860.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-01,south_korea,99463.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-01,japan,30578.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-01,philippines,27446.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-01,usa,16509.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M01.xls,2019-01
+2019-02,total,3545701.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-02,mainland_china,2559144.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-02,hong_kong,658030.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-02,taiwan,82579.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-02,south_korea,86179.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-02,japan,21771.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-02,philippines,31570.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-02,usa,14144.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M02.xls,2019-02
+2019-03,total,3388931.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-03,mainland_china,2384653.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-03,hong_kong,601344.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-03,taiwan,92414.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-03,south_korea,76409.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-03,japan,36636.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-03,philippines,33651.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-03,usa,19553.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M03.xls,2019-03
+2019-04,total,3432187.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-04,mainland_china,2339868.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-04,hong_kong,696902.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-04,taiwan,91829.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-04,south_korea,61573.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-04,japan,27179.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-04,philippines,41381.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-04,usa,22004.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M04.xls,2019-04
+2019-05,total,3396835.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-05,mainland_china,2425741.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-05,hong_kong,581780.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-05,taiwan,87837.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-05,south_korea,65763.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-05,japan,33753.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-05,philippines,48585.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-05,usa,17016.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M05.xls,2019-05
+2019-06,total,3095853.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-06,mainland_china,2100557.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-06,hong_kong,623114.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-06,taiwan,94078.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-06,south_korea,60753.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-06,japan,25151.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-06,philippines,42356.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-06,usa,17564.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M06.xls,2019-06
+2019-07,total,3530233.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-07,mainland_china,2569941.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-07,hong_kong,634426.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-07,taiwan,96675.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-07,south_korea,55372.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-07,japan,21254.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-07,philippines,30930.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-07,usa,18953.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M07.xls,2019-07
+2019-08,total,3623116.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-08,mainland_china,2646406.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-08,hong_kong,666010.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-08,taiwan,95239.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-08,south_korea,62731.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-08,japan,25171.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-08,philippines,25372.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-08,usa,13607.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M08.xls,2019-08
+2019-09,total,2764924.0,numeric,1,C5,Total,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-09,mainland_china,1924490.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-09,hong_kong,564771.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-09,taiwan,88327.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-09,south_korea,41590.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-09,japan,20983.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-09,philippines,27740.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-09,usa,12168.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M09.xls,2019-09
+2019-10,total,3209751.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-10,mainland_china,2342373.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-10,hong_kong,567777.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-10,taiwan,84797.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-10,south_korea,43322.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-10,japan,16667.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-10,philippines,32967.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-10,usa,15499.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M10.xls,2019-10
+2019-11,total,2910118.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-11,mainland_china,2030742.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-11,hong_kong,571071.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-11,taiwan,83006.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-11,south_korea,42968.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-11,japan,17969.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-11,philippines,33942.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-11,usa,18081.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M11.xls,2019-11
+2019-12,total,3083406.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2019_M12.xls,2019-12
+2019-12,mainland_china,2094810.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2019_M12.xls,2019-12
+2019-12,hong_kong,655129.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2019_M12.xls,2019-12
+2019-12,taiwan,79714.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2019_M12.xls,2019-12
+2019-12,south_korea,46903.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2019_M12.xls,2019-12
+2019-12,japan,18671.0,numeric,1,C13,Japan,visitor/E_MV_FR_2019_M12.xls,2019-12
+2019-12,philippines,47166.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2019_M12.xls,2019-12
+2019-12,usa,14702.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2019_M12.xls,2019-12
+2020-01,total,2850465.0,numeric,1,C5,Total,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-01,mainland_china,2132032.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-01,hong_kong,476032.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-01,taiwan,70382.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-01,south_korea,43129.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-01,japan,14009.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-01,philippines,26738.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-01,usa,11623.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M01.xls,2020-01
+2020-02,total,156394.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-02,mainland_china,72307.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-02,hong_kong,62489.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-02,taiwan,5967.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-02,south_korea,1210.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-02,japan,978.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-02,philippines,3379.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-02,usa,1262.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M02.xls,2020-02
+2020-03,total,212311.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-03,mainland_china,88890.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-03,hong_kong,111347.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-03,taiwan,4591.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-03,south_korea,100.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-03,japan,208.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-03,philippines,1890.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-03,usa,584.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M03.xls,2020-03
+2020-04,total,11041.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-04,mainland_china,10500.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-04,hong_kong,328.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-04,taiwan,210.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-04,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-04,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-04,philippines,0.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-04,usa,0.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M04.xls,2020-04
+2020-05,total,16133.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-05,mainland_china,14793.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-05,hong_kong,1184.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-05,taiwan,152.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-05,south_korea,1.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-05,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-05,philippines,2.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-05,usa,0.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M05.xls,2020-05
+2020-06,total,22556.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-06,mainland_china,21067.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-06,hong_kong,1142.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-06,taiwan,326.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-06,south_korea,4.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-06,japan,1.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-06,philippines,1.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-06,usa,1.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M06.xls,2020-06
+2020-07,total,74006.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-07,mainland_china,66489.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-07,hong_kong,6240.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-07,taiwan,1271.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-07,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-07,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-07,philippines,1.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-07,usa,0.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M07.xls,2020-07
+2020-08,total,227113.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-08,mainland_china,200833.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-08,hong_kong,23415.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-08,taiwan,2862.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-08,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-08,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-08,philippines,0.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-08,usa,1.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M08.xls,2020-08
+2020-09,total,449085.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-09,mainland_china,412451.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-09,hong_kong,33115.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-09,taiwan,3515.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-09,south_korea,1.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-09,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-09,philippines,2.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-09,usa,1.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M09.xls,2020-09
+2020-10,total,581986.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-10,mainland_china,539482.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-10,hong_kong,37909.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-10,taiwan,4574.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-10,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-10,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-10,philippines,1.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-10,usa,0.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M10.xls,2020-10
+2020-11,total,636351.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-11,mainland_china,588511.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-11,hong_kong,43178.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-11,taiwan,4589.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-11,south_korea,10.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-11,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-11,philippines,4.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-11,usa,14.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M11.xls,2020-11
+2020-12,total,659407.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2020_M12.xls,2020-12
+2020-12,mainland_china,606884.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2020_M12.xls,2020-12
+2020-12,hong_kong,46786.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2020_M12.xls,2020-12
+2020-12,taiwan,5685.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2020_M12.xls,2020-12
+2020-12,south_korea,2.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2020_M12.xls,2020-12
+2020-12,japan,4.0,numeric,1,C13,Japan,visitor/E_MV_FR_2020_M12.xls,2020-12
+2020-12,philippines,0.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2020_M12.xls,2020-12
+2020-12,usa,3.0,numeric,1,C22,U.S.A.,visitor/E_MV_FR_2020_M12.xls,2020-12
+2021-01,total,556765.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-01,mainland_china,496157.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-01,hong_kong,50379.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-01,taiwan,10212.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-01,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-01,japan,0.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-01,philippines,0.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-01,usa,2.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M01.xls,2021-01
+2021-02,total,427122.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-02,mainland_china,380649.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-02,hong_kong,40037.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-02,taiwan,6410.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-02,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-02,japan,1.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-02,philippines,1.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-02,usa,9.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M02.xls,2021-02
+2021-03,total,754541.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-03,mainland_china,688353.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-03,hong_kong,58953.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-03,taiwan,7183.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-03,south_korea,1.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-03,japan,2.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-03,philippines,0.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-03,usa,8.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M03.xls,2021-03
+2021-04,total,794819.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-04,mainland_china,730934.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-04,hong_kong,56760.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-04,taiwan,7091.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-04,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-04,japan,1.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-04,philippines,3.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-04,usa,4.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M04.xls,2021-04
+2021-05,total,866063.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-05,mainland_china,795389.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-05,hong_kong,64265.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-05,taiwan,6363.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-05,south_korea,0.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-05,japan,2.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-05,philippines,4.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-05,usa,7.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M05.xls,2021-05
+2021-06,total,528519.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-06,mainland_china,471935.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-06,hong_kong,52296.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-06,taiwan,4213.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-06,south_korea,2.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-06,japan,2.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-06,philippines,4.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-06,usa,18.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M06.xls,2021-06
+2021-07,total,789407.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-07,mainland_china,724342.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-07,hong_kong,59135.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-07,taiwan,5800.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-07,south_korea,5.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-07,japan,11.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-07,philippines,7.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-07,usa,18.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M07.xls,2021-07
+2021-08,total,409207.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-08,mainland_china,369467.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-08,hong_kong,36207.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-08,taiwan,3453.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-08,south_korea,2.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-08,japan,2.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-08,philippines,0.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-08,usa,17.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M08.xls,2021-08
+2021-09,total,629085.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-09,mainland_china,583056.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-09,hong_kong,41156.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-09,taiwan,4813.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-09,south_korea,1.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-09,japan,6.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-09,philippines,4.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-09,usa,7.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M09.xls,2021-09
+2021-10,total,328245.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-10,mainland_china,300996.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-10,hong_kong,24403.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-10,taiwan,2809.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-10,south_korea,2.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-10,japan,1.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-10,philippines,3.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-10,usa,5.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M10.xls,2021-10
+2021-11,total,801300.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-11,mainland_china,741226.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-11,hong_kong,54655.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-11,taiwan,5297.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-11,south_korea,3.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-11,japan,6.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-11,philippines,1.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-11,usa,15.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M11.xls,2021-11
+2021-12,total,820870.0,numeric,1,C5,TOTAL,visitor/E_MV_FR_2021_M12.xls,2021-12
+2021-12,mainland_china,762554.0,numeric,1,C6,Mainland China,visitor/E_MV_FR_2021_M12.xls,2021-12
+2021-12,hong_kong,50768.0,numeric,1,C8,Hong Kong,visitor/E_MV_FR_2021_M12.xls,2021-12
+2021-12,taiwan,7306.0,numeric,1,C9,Taiwan,visitor/E_MV_FR_2021_M12.xls,2021-12
+2021-12,south_korea,6.0,numeric,1,C15,Republic of Korea,visitor/E_MV_FR_2021_M12.xls,2021-12
+2021-12,japan,30.0,numeric,1,C13,Japan,visitor/E_MV_FR_2021_M12.xls,2021-12
+2021-12,philippines,0.0,numeric,1,C10,Philippines,visitor/E_MV_FR_2021_M12.xls,2021-12
+2021-12,usa,61.0,numeric,1,C22,USA,visitor/E_MV_FR_2021_M12.xls,2021-12
+2022-01,total,694430.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-01,mainland_china,642016.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-01,hong_kong,44380.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-01,taiwan,7896.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-01,south_korea,11.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-01,japan,14.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-01,philippines,3.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-01,usa,21.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M01.xls,2022-01
+2022-02,total,655505.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-02,mainland_china,609249.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-02,hong_kong,41409.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-02,taiwan,4742.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-02,south_korea,8.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-02,japan,5.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-02,philippines,2.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-02,usa,27.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M02.xls,2022-02
+2022-03,total,526912.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-03,mainland_china,468995.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-03,hong_kong,52862.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-03,taiwan,4867.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-03,south_korea,3.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-03,japan,15.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-03,philippines,0.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-03,usa,16.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M03.xls,2022-03
+2022-04,total,606841.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-04,mainland_china,534899.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-04,hong_kong,65418.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-04,taiwan,6415.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-04,south_korea,8.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-04,japan,9.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-04,philippines,2.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-04,usa,11.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M04.xls,2022-04
+2022-05,total,600748.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-05,mainland_china,538458.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-05,hong_kong,56670.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-05,taiwan,5497.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-05,south_korea,7.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-05,japan,11.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-05,philippines,1.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-05,usa,13.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M05.xls,2022-05
+2022-06,total,380671.0,numeric,1,D10,Total,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-06,mainland_china,336488.0,numeric,1,D11,Mainland China,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-06,hong_kong,38895.0,numeric,1,D13,Hong Kong,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-06,taiwan,5148.0,numeric,1,D14,Taiwan,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-06,south_korea,1.0,numeric,1,D20,Republic of Korea,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-06,japan,10.0,numeric,1,D18,Japan,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-06,philippines,9.0,numeric,1,D15,Philippines,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-06,usa,22.0,numeric,1,D27,USA,visitor/E_MV_2022_M06.xlsx,2022-06
+2022-07,total,9759.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-07,mainland_china,7321.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-07,hong_kong,497.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-07,taiwan,1877.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-07,south_korea,3.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-07,japan,1.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-07,philippines,9.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-07,usa,7.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M07.xls,2022-07
+2022-08,total,331397.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-08,mainland_china,290138.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-08,hong_kong,36205.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-08,taiwan,4384.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-08,south_korea,47.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-08,japan,65.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-08,philippines,13.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-08,usa,72.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M08.xlsx,2022-08
+2022-09,total,557842.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-09,mainland_china,502668.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-09,hong_kong,46179.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-09,taiwan,6615.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-09,south_korea,261.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-09,japan,290.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-09,philippines,19.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-09,usa,279.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M09.xlsx,2022-09
+2022-10,total,580333.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-10,mainland_china,518843.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-10,hong_kong,49510.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-10,taiwan,7614.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-10,south_korea,862.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-10,japan,830.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-10,philippines,49.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-10,usa,470.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M10.xlsx,2022-10
+2022-11,total,366511.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-11,mainland_china,320267.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-11,hong_kong,38562.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-11,taiwan,5569.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-11,south_korea,208.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-11,japan,158.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-11,philippines,21.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-11,usa,297.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M11.xlsx,2022-11
+2022-12,total,389390.0,numeric,1,D10,Total,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2022-12,mainland_china,336593.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2022-12,hong_kong,42860.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2022-12,taiwan,6679.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2022-12,south_korea,330.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2022-12,japan,273.0,numeric,1,D18,Japan,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2022-12,philippines,34.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2022-12,usa,542.0,numeric,1,D27,USA,visitor/E_MV_FR_2022_M12.xlsx,2022-12
+2023-01,total,1397748.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-01,mainland_china,991641.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-01,hong_kong,356958.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-01,taiwan,18868.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-01,south_korea,2362.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-01,japan,2155.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-01,philippines,10322.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-01,usa,2078.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M01.xlsx,2023-01
+2023-02,total,1593743.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-02,mainland_china,1003999.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-02,hong_kong,523271.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-02,taiwan,22411.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-02,south_korea,3512.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-02,japan,2273.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-02,philippines,12043.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-02,usa,2469.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M02.xlsx,2023-02
+2023-03,total,1956867.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-03,mainland_china,1242358.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-03,hong_kong,622304.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-03,taiwan,26645.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-03,south_korea,4851.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-03,japan,3266.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-03,philippines,15423.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-03,usa,4189.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M03.xlsx,2023-03
+2023-04,total,2274050.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-04,mainland_china,1386944.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-04,hong_kong,745282.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-04,taiwan,33295.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-04,south_korea,8095.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-04,japan,3890.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-04,philippines,29599.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-04,usa,6153.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M04.xlsx,2023-04
+2023-05,total,2213807.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-05,mainland_china,1474304.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-05,hong_kong,601991.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-05,taiwan,31537.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-05,south_korea,13057.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-05,japan,5539.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-05,philippines,21660.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-05,usa,6891.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M05.xlsx,2023-05
+2023-06,total,2209662.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-06,mainland_china,1444933.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-06,hong_kong,601663.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-06,taiwan,42964.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-06,south_korea,14458.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-06,japan,5078.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-06,philippines,25235.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-06,usa,8548.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M06.xlsx,2023-06
+2023-07,total,2759544.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-07,mainland_china,1910371.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-07,hong_kong,660878.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-07,taiwan,58539.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-07,south_korea,19740.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-07,japan,5560.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-07,philippines,31096.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-07,usa,9736.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M07.xlsx,2023-07
+2023-08,total,3221691.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-08,mainland_china,2322580.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-08,hong_kong,711684.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-08,taiwan,58104.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-08,south_korea,22871.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-08,japan,8476.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-08,philippines,26722.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-08,usa,8708.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M08.xlsx,2023-08
+2023-09,total,2301056.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-09,mainland_china,1589423.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-09,hong_kong,534755.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-09,taiwan,50660.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-09,south_korea,22283.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-09,japan,9667.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-09,philippines,24705.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-09,usa,7655.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M09.xlsx,2023-09
+2023-10,total,2757308.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-10,mainland_china,1949510.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-10,hong_kong,592325.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-10,taiwan,53667.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-10,south_korea,25647.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-10,japan,7769.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-10,philippines,29864.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-10,usa,10782.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M10.xlsx,2023-10
+2023-11,total,2583597.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-11,mainland_china,1770861.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-11,hong_kong,558249.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-11,taiwan,55144.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-11,south_korea,30159.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-11,japan,11564.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-11,philippines,39857.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-11,usa,13712.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M11.xlsx,2023-11
+2023-12,total,2943930.0,numeric,1,D10,Total,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2023-12,mainland_china,1962223.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2023-12,hong_kong,686441.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2023-12,taiwan,56655.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2023-12,south_korea,37569.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2023-12,japan,9918.0,numeric,1,D18,Japan,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2023-12,philippines,47635.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2023-12,usa,12893.0,numeric,1,D27,USA,visitor/E_MV_FR_2023_M12.xlsx,2023-12
+2024-01,total,2861609.0,numeric,1,D10,Total,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-01,mainland_china,2056133.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-01,hong_kong,546277.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-01,taiwan,59921.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-01,south_korea,50552.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-01,japan,10646.0,numeric,1,D18,Japan,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-01,philippines,34102.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-01,usa,10922.0,numeric,1,D27,USA,visitor/E_MV_FR_2024_M01.xlsx,2024-01
+2024-02,total,3293564.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-02,mainland_china,2449243.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-02,hong_kong,608739.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-02,taiwan,59390.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-02,south_korea,41844.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-02,japan,11442.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-02,philippines,39837.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-02,usa,9903.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M02.xlsx,2024-02
+2024-03,total,2720584.0,numeric,1,D10,Total,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-03,mainland_china,1786536.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-03,hong_kong,662887.0,numeric,1,D13,Hong Kong,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-03,taiwan,62605.0,numeric,1,D14,Taiwan,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-03,south_korea,37123.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-03,japan,14041.0,numeric,1,D18,Japan,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-03,philippines,40686.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-03,usa,12558.0,numeric,1,D27,USA,visitor/E_MV_FR_2024_M03.xlsx,2024-03
+2024-04,total,2600717.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-04,mainland_china,1737314.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-04,hong_kong,581646.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-04,taiwan,73460.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-04,south_korea,37493.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-04,japan,8307.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-04,philippines,35851.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-04,usa,12872.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M04.xlsx,2024-04
+2024-05,total,2692191.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-05,mainland_china,1856283.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-05,hong_kong,582083.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-05,taiwan,68971.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-05,south_korea,33999.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-05,japan,9924.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-05,philippines,35852.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-05,usa,10027.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M05.xlsx,2024-05
+2024-06,total,2551318.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-06,mainland_china,1652490.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-06,hong_kong,626835.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-06,taiwan,80548.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-06,south_korea,30848.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-06,japan,7510.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-06,philippines,48008.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-06,usa,13284.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M06.xlsx,2024-06
+2024-07,total,3021189.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-07,mainland_china,2183397.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-07,hong_kong,589026.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-07,taiwan,75783.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-07,south_korea,32825.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-07,japan,8778.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-07,philippines,42963.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-07,usa,14869.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M07.xlsx,2024-07
+2024-08,total,3651731.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-08,mainland_china,2752322.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-08,hong_kong,663449.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-08,taiwan,73629.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-08,south_korea,36923.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-08,japan,10582.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-08,philippines,35180.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-08,usa,10295.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M08.xlsx,2024-08
+2024-09,total,2528011.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-09,mainland_china,1743695.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-09,hong_kong,541129.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-09,taiwan,69573.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-09,south_korea,39890.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-09,japan,11771.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-09,philippines,33058.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-09,usa,8649.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M09.xlsx,2024-09
+2024-10,total,3135358.0,numeric,1,D10,Total,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-10,mainland_china,2263443.0,numeric,1,D11,Mainland China,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-10,hong_kong,590930.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-10,taiwan,68701.0,numeric,1,D14,Taiwan region,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-10,south_korea,47069.0,numeric,1,D20,Republic of Korea,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-10,japan,9594.0,numeric,1,D18,Japan,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-10,philippines,38924.0,numeric,1,D15,Philippines,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-10,usa,13022.0,numeric,1,D27,USA,visitor/E_MV_TAB_2024_M10.xlsx,2024-10
+2024-11,total,2832041.0,numeric,1,D10,Total,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-11,mainland_china,1965651.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-11,hong_kong,554053.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-11,taiwan,71280.0,numeric,1,D14,Taiwan region,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-11,south_korea,48594.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-11,japan,11719.0,numeric,1,D18,Japan,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-11,philippines,48641.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-11,usa,16218.0,numeric,1,D27,USA,visitor/E_MV_FR_2024_M11.xlsx,2024-11
+2024-12,total,3040337.0,numeric,1,D10,Total,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2024-12,mainland_china,2044917.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2024-12,hong_kong,632668.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2024-12,taiwan,70550.0,numeric,1,D14,Taiwan region,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2024-12,south_korea,55024.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2024-12,japan,12110.0,numeric,1,D18,Japan,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2024-12,philippines,60297.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2024-12,usa,15322.0,numeric,1,D27,USA,visitor/E_MV_FR_2024_M12.xlsx,2024-12
+2025-01,total,3646561.0,numeric,1,D10,Total,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-01,mainland_china,2750284.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-01,hong_kong,577983.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-01,taiwan,77163.0,numeric,1,D14,Taiwan region,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-01,south_korea,65659.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-01,japan,12029.0,numeric,1,D18,Japan,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-01,philippines,48499.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-01,usa,12367.0,numeric,1,D27,USA,visitor/E_MV_FR_2025_M01.xlsx,2025-01
+2025-02,total,3147184.0,numeric,1,D10,Total,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-02,mainland_china,2291662.0,numeric,1,D11,Mainland China,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-02,hong_kong,579843.0,numeric,1,D13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-02,taiwan,67951.0,numeric,1,D14,Taiwan region,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-02,south_korea,59330.0,numeric,1,D20,Republic of Korea,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-02,japan,14444.0,numeric,1,D18,Japan,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-02,philippines,38847.0,numeric,1,D15,Philippines,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-02,usa,10561.0,numeric,1,D27,USA,visitor/E_MV_FR_2025_M02.xlsx,2025-02
+2025-03,total,3068920.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-03,mainland_china,2164089.0,numeric,1,E11,Mainland China,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-03,hong_kong,595216.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-03,taiwan,76032.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-03,south_korea,47266.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-03,japan,18190.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-03,philippines,39213.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-03,usa,13701.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M03.xlsx,2025-03
+2025-04,total,3092791.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-04,mainland_china,2126212.0,numeric,1,E11,Mainland China,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-04,hong_kong,659844.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-04,taiwan,76721.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-04,south_korea,37215.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-04,japan,8646.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-04,philippines,43097.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-04,usa,13429.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M04.xlsx,2025-04
+2025-05,total,3372081.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-05,mainland_china,2439936.0,numeric,1,E11,Mainland China,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-05,hong_kong,621106.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-05,taiwan,78828.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-05,south_korea,41765.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-05,japan,13500.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-05,philippines,57018.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-05,usa,11241.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M05.xlsx,2025-05
+2025-06,total,2891003.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-06,mainland_china,1995627.0,numeric,1,E11,Chinese mainland,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-06,hong_kong,613329.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-06,taiwan,85040.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-06,south_korea,30916.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-06,japan,9626.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-06,philippines,47041.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-06,usa,15158.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M06.xlsx,2025-06
+2025-07,total,3458366.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-07,mainland_china,2563212.0,numeric,1,E11,Chinese mainland,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-07,hong_kong,625343.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-07,taiwan,92037.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-07,south_korea,32288.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-07,japan,8743.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-07,philippines,37912.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-07,usa,15796.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M07.xlsx,2025-07
+2025-08,total,4219034.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-08,mainland_china,3257874.0,numeric,1,E11,Chinese mainland,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-08,hong_kong,681740.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-08,taiwan,89057.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-08,south_korea,35177.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-08,japan,16630.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-08,philippines,38389.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-08,usa,11755.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M08.xlsx,2025-08
+2025-09,total,2775130.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-09,mainland_china,1989583.0,numeric,1,E11,Chinese mainland,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-09,hong_kong,525160.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-09,taiwan,84233.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-09,south_korea,32878.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-09,japan,14416.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-09,philippines,32835.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-09,usa,8322.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M09.xlsx,2025-09
+2025-10,total,3472477.0,numeric,1,E10,Total,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-10,mainland_china,2534601.0,numeric,1,E11,Chinese mainland,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-10,hong_kong,584767.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-10,taiwan,92165.0,numeric,1,E14,Taiwan region,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-10,south_korea,52057.0,numeric,1,E20,Republic of Korea,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-10,japan,12675.0,numeric,1,E18,Japan,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-10,philippines,44863.0,numeric,1,E15,Philippines,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-10,usa,15467.0,numeric,1,E27,USA,visitor/E_MV_FR_2025_M10.xlsx,2025-10
+2025-11,total,3345683.0,numeric,1,E10,Total,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-11,mainland_china,2397043.0,numeric,1,E11,Chinese mainland,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-11,hong_kong,584108.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-11,taiwan,90582.0,numeric,1,E14,Taiwan region,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-11,south_korea,55517.0,numeric,1,E20,Republic of Korea,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-11,japan,16187.0,numeric,1,E18,Japan,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-11,philippines,49748.0,numeric,1,E15,Philippines,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-11,usa,17502.0,numeric,1,E27,USA,visitor/CPE_MV_FR_2025_M11.xlsx,2025-11
+2025-12,total,3580130.0,numeric,1,E10,Total,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2025-12,mainland_china,2507041.0,numeric,1,E11,Chinese mainland,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2025-12,hong_kong,652143.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2025-12,taiwan,86331.0,numeric,1,E14,Taiwan region,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2025-12,south_korea,57570.0,numeric,1,E20,Republic of Korea,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2025-12,japan,14369.0,numeric,1,E18,Japan,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2025-12,philippines,62822.0,numeric,1,E15,Philippines,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2025-12,usa,17161.0,numeric,1,E27,USA,visitor/CPE_MV_FR_2025_M12.xlsx,2025-12
+2026-01,total,3647328.0,numeric,1,F10,Total,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-01,mainland_china,2705231.0,numeric,1,F11,Chinese mainland,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-01,hong_kong,570490.0,numeric,1,F13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-01,taiwan,93154.0,numeric,1,F14,Taiwan region,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-01,south_korea,75198.0,numeric,1,F20,Republic of Korea,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-01,japan,11834.0,numeric,1,F18,Japan,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-01,philippines,45425.0,numeric,1,F15,Philippines,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-01,usa,12948.0,numeric,1,F27,USA,visitor/CPE_MV_FR_2026_M01.xlsx,2026-01
+2026-02,total,4172940.0,numeric,1,E10,Total,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-02,mainland_china,3291164.0,numeric,1,E11,Chinese mainland,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-02,hong_kong,591300.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-02,taiwan,89628.0,numeric,1,E14,Taiwan region,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-02,south_korea,55994.0,numeric,1,E20,Republic of Korea,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-02,japan,8393.0,numeric,1,E18,Japan,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-02,philippines,45195.0,numeric,1,E15,Philippines,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-02,usa,11142.0,numeric,1,E27,USA,visitor/CPE_MV_FR_2026_M02.xlsx,2026-02
+2026-03,total,3393636.0,numeric,1,E10,Total,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-03,mainland_china,2392526.0,numeric,1,E11,Chinese mainland,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-03,hong_kong,621973.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-03,taiwan,102682.0,numeric,1,E14,Taiwan region,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-03,south_korea,53746.0,numeric,1,E20,Republic of Korea,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-03,japan,17982.0,numeric,1,E18,Japan,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-03,philippines,41129.0,numeric,1,E15,Philippines,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-03,usa,15250.0,numeric,1,E27,USA,visitor/CPE_MV_FR_2026_M03.xlsx,2026-03
+2026-04,total,3441396.0,numeric,1,E10,Total,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-04,mainland_china,2405286.0,numeric,1,E11,Chinese mainland,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-04,hong_kong,680521.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-04,taiwan,101453.0,numeric,1,E14,Taiwan region,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-04,south_korea,40603.0,numeric,1,E20,Republic of Korea,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-04,japan,8119.0,numeric,1,E18,Japan,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-04,philippines,51544.0,numeric,1,E15,Philippines,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-04,usa,15299.0,numeric,1,E27,USA,visitor/CPE_MV_FR_2026_M04.xlsx,2026-04
+2026-05,total,3487994.0,numeric,1,E10,Total,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-05,mainland_china,2541802.0,numeric,1,E11,Chinese mainland,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-05,hong_kong,618341.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-05,taiwan,93701.0,numeric,1,E14,Taiwan region,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-05,south_korea,35663.0,numeric,1,E20,Republic of Korea,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-05,japan,12409.0,numeric,1,E18,Japan,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-05,philippines,50462.0,numeric,1,E15,Philippines,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-05,usa,12426.0,numeric,1,E27,USA,visitor/CPE_MV_FR_2026_M05.xlsx,2026-05
+2026-06,total,2801152.0,numeric,1,E10,Total,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
+2026-06,mainland_china,1950194.0,numeric,1,E11,Chinese mainland,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
+2026-06,hong_kong,577275.0,numeric,1,E13,Hong Kong Special Administrative Region,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
+2026-06,taiwan,95277.0,numeric,1,E14,Taiwan region,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
+2026-06,south_korea,23054.0,numeric,1,E20,Republic of Korea,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
+2026-06,japan,8080.0,numeric,1,E18,Japan,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
+2026-06,philippines,36686.0,numeric,1,E15,Philippines,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
+2026-06,usa,15056.0,numeric,1,E27,USA,visitor/CPE_MV_FR_2026_M06.xlsx,2026-06
