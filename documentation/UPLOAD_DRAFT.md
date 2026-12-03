@@ -46,7 +46,11 @@ with limited category detail. I would next add visitor expenditure, average
 length of stay and retail volume measures, and extend the time window. That
 would help separate price and mix effects from changes in demand. The portfolio
 currently reflects course projects. Future updates will add more independent
-analyses, stronger linked exhibits and a clearer case-study narrative.
+analyses, stronger linked exhibits and a clearer case-study narrative. Working
+on this project also changed how I evaluate evidence. I now check the
+denominator, the unit and the release date before drawing a comparison, and I
+try to make the source trail visible to readers instead of keeping it inside
+the analyst's notes.
 
 ## Collaborative project forum draft
 

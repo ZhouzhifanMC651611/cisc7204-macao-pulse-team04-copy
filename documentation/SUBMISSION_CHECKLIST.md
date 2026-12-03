@@ -99,7 +99,10 @@ https://zhouzhifanmc651611.github.io/cisc7204-macao-pulse-team04-copy/
 > extend the time window. That would help separate price and mix effects from
 > changes in demand. The portfolio currently reflects course projects. Future
 > updates will add more independent analyses, stronger linked exhibits and a
-> clearer case-study narrative.
+> clearer case-study narrative. Working on this project also changed how I
+> evaluate evidence. I now check the denominator, the unit and the release date
+> before drawing a comparison, and I try to make the source trail visible to
+> readers instead of keeping it inside the analyst's notes.
 
 ### 6. Collaborative project forum
 
