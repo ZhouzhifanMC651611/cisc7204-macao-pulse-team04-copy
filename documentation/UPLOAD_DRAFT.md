@@ -11,6 +11,15 @@ activities. Use the group shown under the signed-in student's name
 | 3 | Project presentation (`1295939`) | `cisc7204-Class_L-Team_04-FinalPPT.pptx` |
 | 4 | Individual project story video (`1301885`) | `cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4` |
 
+## Individual video requirement check
+
+- Main video: 14:30.0, so it is within the required 10-15 minute range.
+- Individual contributions: the clearly labelled section on slides 12-17 lasts
+  5:00.5 (about 07:39-12:40) and covers WP4 hotel analysis, the data workflow cross-review, data
+  collection, wrangling, rate selection, Figure 3, challenges and deliverables.
+- Final project demo URL shown in the PPT: 4:53, so it is shorter than 5 minutes.
+- Format: MP4, 1920x1080, H.264, AAC, 30 fps and embedded English subtitles.
+
 ## Public links
 
 - Live portfolio website:
@@ -19,8 +28,8 @@ activities. Use the group shown under the signed-in student's name
   https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy
 - Individual story video:
   https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4
-- Team project introduction video:
-  https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/Team-project-intro-team4.mp4
+- Final technical project demonstration (4:53):
+  https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Team04-FinalDemo.mp4
 
 ## Personal portfolio forum draft
 

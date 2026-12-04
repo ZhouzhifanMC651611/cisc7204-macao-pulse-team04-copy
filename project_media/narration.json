@@ -56,21 +56,46 @@
   },
   {
     "slide": 12,
-    "title": "Good Data Depends on Reproducible Decisions",
-    "text": "My main tasks were in the hotel work package and the shared data layer. I reviewed the hotel calculation choice, traced official quarterly rates and connected the class evidence to the project's reproducible outputs. The main challenge was that the workbooks changed layout across years. Instead of relying on one fixed cell position, the preparation workflow identifies the relevant period from the workbook headings and still retains source-file provenance. That choice allows another student to inspect the code, rerun the panel and compare the resulting rates without relying on memory."
+    "title": "My Role in the Project",
+    "text": "I will now spend five minutes on my specific tasks and contributions. My primary role was owner of Work Package 4, the hotel analysis. My secondary role was cross reviewer for Work Package 2, which built and documented the shared data layer. That meant I was not only producing a hotel chart. I had to ensure the hotel measure was defensible, the class-level result was traceable, and the shared quarterly panel was suitable for the team's cross-sector comparison. My main deliverables were the official-rate reconciliation, the hotel-class table, Figure 3, the method wording, and verification of the source evidence used by the report and presentation."
   },
   {
     "slide": 13,
+    "title": "Task 1: Collect the Correct Releases",
+    "text": "The first technical task was data collection and source control. For hotels, the archive contains ninety monthly releases and thirty quarterly comparison releases from the Macao Statistics and Census Service. I reviewed how those releases were registered and how the hotel evidence could be traced back to the published workbook. The source record captures the URL, release identifier, download time, file size and SHA-256 checksum. The original workbooks remain unchanged. This matters because a polished chart is not evidence by itself. The reader must be able to move from the plotted rate to the archived file and then to the published period."
+  },
+  {
+    "slide": 14,
+    "title": "Task 2: Decide Which Occupancy Rate to Use",
+    "text": "My main analytical decision was the treatment of frequency. The project needs a common quarterly timeline, so one option was to average the three published monthly occupancy rates. That calculation looks simple, but occupancy is a ratio, and a simple average does not necessarily reproduce the official quarterly rate. I therefore used the published quarterly occupancy rate as the primary measure and retained the monthly comparison as a diagnostic check. Across the thirty quarters, differences are usually small, but they are not always negligible; the three-star comparison shows a larger outlier in 2022Q3. This led me to a clear rule: when an official statistic publishes the target frequency, the analysis should not replace it with an undocumented approximation."
+  },
+  {
+    "slide": 15,
+    "title": "Task 3: Wrangle Changing Workbooks",
+    "text": "The data-wrangling challenge was structural change across releases. The hotel files switch between XLS and XLSX, and the relevant table is not always in the same worksheet location. A fixed cell reference would work for one vintage and fail for another. The workflow instead identifies the reporting period from workbook headings and retains the worksheet and cell locations used for each selected observation. I also checked expected months and quarters, class definitions and key endpoint values. For example, the 2026Q2 hotel total is 88.6 percent, while the class values are 85.1, 81.3, 86.1 and 92.1 percent. Those checks convert a fragile extraction into a reviewable data process."
+  },
+  {
+    "slide": 16,
+    "title": "Task 4: Build and Read Figure 3",
+    "text": "The next task converted the cleaned rates into the hotel-class evidence shown in Figure 3. I compared 2026Q2 with each class's own 2019Q2 value rather than only comparing the classes with each other. That shows a ten-point rise for two-star hotels, a ten-point-four decline for three-star hotels, and smaller changes for the four-star and five-star groups. I also kept an important limitation visible: the selected classes do not form a simple additive decomposition of the total. The figure therefore supports a statement about composition and uneven recovery. It does not prove that hotel class caused the difference, and it does not let the audience infer a visitor-only explanation."
+  },
+  {
+    "slide": 17,
+    "title": "Task 5: Cross-Review the Shared Data Layer",
+    "text": "My cross-review responsibility connected the hotel work to the rest of the project. I checked that the processed panel covered thirty consecutive quarters from 2019Q1 through 2026Q2 and used consistent quarter keys across the visitor, hotel and retail streams. I also checked that the hotel total and class values entered the evidence tables with the correct period and unit. This review was not a repeat of the data engineer's work. It was a second interpretation test: could another member understand the definition, locate the source and reproduce the comparison without relying on memory? Finally, I helped keep the wording aligned with what the evidence can support, including the difference between association, composition and causation."
+  },
+  {
+    "slide": 18,
     "title": "Project Evaluation",
     "text": "We evaluated the project against four criteria. The data criterion passed because the panel contains thirty consecutive quarters with complete core values. Traceability passed because the source manifest, data dictionary and observation tables identify files and source cells. Reproducibility passed because the notebook and scripts rebuild the panel and figures, and the dashboard uses the same processed tables. Communication passed because each figure states its measure, unit and reference, and the report explains the design choices and limitations."
   },
   {
-    "slide": 14,
+    "slide": 19,
     "title": "What I Learned",
     "text": "My main personal lesson is that the denominator is part of the analysis. A monthly hotel average can appear reasonable, yet it may not reproduce the official quarterly rate. I also learned that reproducibility is not only a final technical check. It begins when files are named and sources are recorded. At the team level, we learned that clear ownership and cross-review help separate good-looking outputs from verified ones. A useful next step would be to add visitor expenditure, length of stay and retail volume measures so that price and mix can be separated more directly."
   },
   {
-    "slide": 15,
+    "slide": 20,
     "title": "Closing",
     "text": "To close, Macao's recovery is broad in aggregate but uneven in structure. Visitor demand and hotel use are close to their 2019 average, while retail remains lower on that benchmark. The source-market, hotel-class and retail-category views show where the aggregate result hides important differences. The project's contribution is a traceable and reproducible comparison, not a causal claim. Thank you for watching my project story."
   }

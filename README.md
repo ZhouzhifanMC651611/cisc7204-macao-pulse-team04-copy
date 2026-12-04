@@ -17,11 +17,13 @@ the final report and the final presentation.
 
 - **Live portfolio:** [https://zhouzhifanmc651611.github.io/cisc7204-macao-pulse-team04-copy/](https://zhouzhifanmc651611.github.io/cisc7204-macao-pulse-team04-copy/)
 - **GitHub repository:** [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy)
-- **Project demo video:** [https://github.com/jingyuanchen11-coder/cisc7204-macao-pulse-team04/blob/main/project_media/Team-project-intro-team4.mp4](https://github.com/jingyuanchen11-coder/cisc7204-macao-pulse-team04/blob/main/project_media/Team-project-intro-team4.mp4)
-- **Zhou Zhifan individual story video:** [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4)
+- **Final technical project demonstration (4:53):**
+  [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Team04-FinalDemo.mp4](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Team04-FinalDemo.mp4)
+- **Zhou Zhifan individual story video (14:30):**
+  [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4)
 
-The repository and video are public. An offline copy is also included at
-`project_media/Team-project-intro-team4.mp4`.
+The repository and videos are public. The final demo and its source narration
+are also included under `project_media/`.
 
 ## Submission contents
 
@@ -143,7 +145,8 @@ cisc7204-Class_L-Team_04-FinalProjectArchive/
 |   |-- cisc7204-Class_L-Team_04-FinalReport.pdf
 |   `-- cisc7204-Class_L-Team_04-FinalPPT.pptx
 `-- project_media/
-    `-- Team-project-intro-team4.mp4
+    |-- cisc7204-Team04-FinalDemo.mp4
+    `-- cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4
 ```
 
 ## Work packages

@@ -1,59 +1,79 @@
 1
-00:00:00,000 --> 00:00:50,000
+00:00:00,000 --> 00:00:50,200
 Hello. I am Zhou Zhifan, student ID MC651611, from Macao Pulse, Class L, Team 04. This is my personal project story for CISC7204 Data Science and Data Visualization. Our project asks whether visitor arrivals, hotel room occupancy and nominal retail sales recovered at the same speed in Macao between 2019 and mid 2026. The one-line answer is that the aggregate recovery is broad, but the structure of that recovery is uneven. In this presentation, I will explain the research design, the evidence, my role in the hotel analysis and data workflow, what we learned, and what remains to improve.
 
 2
-00:00:50,200 --> 00:01:31,220
+00:00:50,200 --> 00:01:31,420
 Our team has six members, each owning a work package and a named cross reviewer. You Yuqi coordinated the project and served as liaison. Chen Jingyuan handled the scribe and data engineering role. He Jiaxin led the visitor-demand stream. I, Zhou Zhifan, owned the hotel analysis and supported the shared data workflow. Feng Jing led retail analysis and quality review, while Ran Fanshuo integrated the visual narrative, report and presentation. Across the project, we followed one rule: the same research question, definitions and source evidence had to connect every workstream.
 
 3
-00:01:31,420 --> 00:02:11,630
+00:01:31,420 --> 00:02:11,830
 Macao is a tourism-oriented city where arrivals, hotel use and retail activity are closely connected. The pandemic interrupted all three, but there was no reason to assume they would return in the same way or at the same time. A visitor count measures demand. Hotel occupancy measures how intensively the available room stock is used. Retail sales measure current-price spending across the retail market, including residents as well as visitors. Our question therefore required a common time window, a transparent benchmark and careful language about association rather than causation.
 
 4
-00:02:11,830 --> 00:02:53,600
+00:02:11,830 --> 00:02:53,800
 The archive contains ninety monthly visitor releases, ninety monthly hotel releases, thirty quarterly hotel comparison releases and thirty quarterly retail releases. We summed monthly visitor counts, used the published quarterly hotel occupancy rate and retained retail sales at their published quarterly frequency. The common observation window is thirty quarters, from 2019Q1 through 2026Q2. Every source file, URL, release date and checksum is recorded in the source manifest, so a reader can trace a result from the panel back to the original DSEC publication.
 
 5
-00:02:53,800 --> 00:03:28,080
+00:02:53,800 --> 00:03:28,280
 We used two benchmarks because each answers a different question. The first index divides each quarter by that indicator's average across all four quarters of 2019. The second divides a quarter by the corresponding quarter in 2019, which helps us consider seasonality. The same numerator can therefore produce different conclusions depending on the denominator. We report both instead of choosing the more convenient result, and we keep the original values visible throughout the analysis.
 
 6
-00:03:28,280 --> 00:04:09,330
+00:03:28,280 --> 00:04:09,530
 Figure one shows the three recovery curves on the 2019 quarterly-mean scale. All three reached their sample minimum in 2020Q2, but they did not return at the same pace. Retail sales first crossed 100 in 2021Q2, visitor arrivals in 2025Q1 and hotel occupancy only in 2026Q1. Each series then showed later reversals. The important point is not simply that each line moved upward. It is that the timing, volatility and current level of recovery differ across three outcomes that are often discussed as one tourism story.
 
 7
-00:04:09,530 --> 00:04:49,740
+00:04:09,530 --> 00:04:49,940
 At the end of the observation window, visitor arrivals were at 98.8 on the annual baseline and hotel occupancy at 97.6. Nominal retail sales were at 93.1. On the matching-quarter basis, the values were 98.0, 98.1 and 100.4. This means the retail conclusion changes materially with the reference period: sales remain below the 2019 average quarter, but are slightly above their own 2019Q2 level. That sensitivity is part of the finding, not a footnote.
 
 8
-00:04:49,940 --> 00:05:29,090
+00:04:49,940 --> 00:05:29,290
 The aggregate visitor count hides a wide source-market spread. In 2026Q2, Taiwan region, the Philippines and mainland China were around or above their 2019Q2 levels. Hong Kong was close to its matching baseline. The United States, Korea and Japan remained materially below theirs, with Japan at only 33.2. This matters for the rest of the analysis because different markets can bring different travel patterns, accommodation demand and spending behaviour. We therefore describe the mix rather than treating all arrivals as equivalent.
 
 9
-00:05:29,290 --> 00:06:14,390
+00:05:29,290 --> 00:06:14,590
 For the hotel stream, I used the official quarterly occupancy rate because averaging monthly rates can produce a different result from the published quarterly measure. The aggregate rate is close to 2019, but the star classes do not move together. Five-star hotels recorded 92.1 percent occupancy in 2026Q2. Two-star hotels were at 85.1 percent, about ten percentage points above their 2019Q2 rate. Three-star hotels were at 81.3 percent, about ten point four points below their own 2019Q2 rate. The data show a difference in composition, not a proven cause.
 
 10
-00:06:14,590 --> 00:06:55,640
+00:06:14,590 --> 00:06:55,840
 Retail provides the strongest evidence of structural difference. Leather goods reached 139.2 against the matching 2019 quarter, while watches, clocks and jewellery reached 136.1. Adult clothing was only 69.0. These are nominal sales values, so price and product mix can move the index without a matching change in sales volume. The category spread also does not represent visitor spending alone, because the retail series includes resident purchases. We use it to show uneven activity, not to prove a visitor-demand effect.
 
 11
-00:06:55,840 --> 00:07:38,860
+00:06:55,840 --> 00:07:39,060
 Our visual review follows Cairo's five questions. First, each chart applies a clear design rule: a common time axis for trajectories, rows for markets and bars for category rankings. Second, the charts are truthful because their scales, units and 2019 denominators are visible. Third, they are functional because the chart type fits the comparison and the 100 reference line supports interpretation. Fourth, they are visually consistent, with restrained color and readable labels. Fifth, they are insightful because they reveal both the aggregate recovery and the differences hidden inside the totals.
 
 12
-00:07:39,060 --> 00:08:18,020
-My main tasks were in the hotel work package and the shared data layer. I reviewed the hotel calculation choice, traced official quarterly rates and connected the class evidence to the project's reproducible outputs. The main challenge was that the workbooks changed layout across years. Instead of relying on one fixed cell position, the preparation workflow identifies the relevant period from the workbook headings and still retains source-file provenance. That choice allows another student to inspect the code, rerun the panel and compare the resulting rates without relying on memory.
+00:07:39,060 --> 00:08:24,870
+I will now spend five minutes on my specific tasks and contributions. My primary role was owner of Work Package 4, the hotel analysis. My secondary role was cross reviewer for Work Package 2, which built and documented the shared data layer. That meant I was not only producing a hotel chart. I had to ensure the hotel measure was defensible, the class-level result was traceable, and the shared quarterly panel was suitable for the team's cross-sector comparison. My main deliverables were the official-rate reconciliation, the hotel-class table, Figure 3, the method wording, and verification of the source evidence used by the report and presentation.
 
 13
-00:08:18,220 --> 00:08:57,280
-We evaluated the project against four criteria. The data criterion passed because the panel contains thirty consecutive quarters with complete core values. Traceability passed because the source manifest, data dictionary and observation tables identify files and source cells. Reproducibility passed because the notebook and scripts rebuild the panel and figures, and the dashboard uses the same processed tables. Communication passed because each figure states its measure, unit and reference, and the report explains the design choices and limitations.
+00:08:24,870 --> 00:09:10,490
+The first technical task was data collection and source control. For hotels, the archive contains ninety monthly releases and thirty quarterly comparison releases from the Macao Statistics and Census Service. I reviewed how those releases were registered and how the hotel evidence could be traced back to the published workbook. The source record captures the URL, release identifier, download time, file size and SHA-256 checksum. The original workbooks remain unchanged. This matters because a polished chart is not evidence by itself. The reader must be able to move from the plotted rate to the archived file and then to the published period.
 
 14
-00:08:57,480 --> 00:09:36,490
-My main personal lesson is that the denominator is part of the analysis. A monthly hotel average can appear reasonable, yet it may not reproduce the official quarterly rate. I also learned that reproducibility is not only a final technical check. It begins when files are named and sources are recorded. At the team level, we learned that clear ownership and cross-review help separate good-looking outputs from verified ones. A useful next step would be to add visitor expenditure, length of stay and retail volume measures so that price and mix can be separated more directly.
+00:09:10,490 --> 00:10:04,310
+My main analytical decision was the treatment of frequency. The project needs a common quarterly timeline, so one option was to average the three published monthly occupancy rates. That calculation looks simple, but occupancy is a ratio, and a simple average does not necessarily reproduce the official quarterly rate. I therefore used the published quarterly occupancy rate as the primary measure and retained the monthly comparison as a diagnostic check. Across the thirty quarters, differences are usually small, but they are not always negligible; the three-star comparison shows a larger outlier in 2022Q3. This led me to a clear rule: when an official statistic publishes the target frequency, the analysis should not replace it with an undocumented approximation.
 
 15
-00:09:36,690 --> 00:10:08,470
+00:10:04,310 --> 00:10:59,980
+The data-wrangling challenge was structural change across releases. The hotel files switch between XLS and XLSX, and the relevant table is not always in the same worksheet location. A fixed cell reference would work for one vintage and fail for another. The workflow instead identifies the reporting period from workbook headings and retains the worksheet and cell locations used for each selected observation. I also checked expected months and quarters, class definitions and key endpoint values. For example, the 2026Q2 hotel total is 88.6 percent, while the class values are 85.1, 81.3, 86.1 and 92.1 percent. Those checks convert a fragile extraction into a reviewable data process.
+
+16
+00:10:59,980 --> 00:11:48,310
+The next task converted the cleaned rates into the hotel-class evidence shown in Figure 3. I compared 2026Q2 with each class's own 2019Q2 value rather than only comparing the classes with each other. That shows a ten-point rise for two-star hotels, a ten-point-four decline for three-star hotels, and smaller changes for the four-star and five-star groups. I also kept an important limitation visible: the selected classes do not form a simple additive decomposition of the total. The figure therefore supports a statement about composition and uneven recovery. It does not prove that hotel class caused the difference, and it does not let the audience infer a visitor-only explanation.
+
+17
+00:11:48,310 --> 00:12:39,590
+My cross-review responsibility connected the hotel work to the rest of the project. I checked that the processed panel covered thirty consecutive quarters from 2019Q1 through 2026Q2 and used consistent quarter keys across the visitor, hotel and retail streams. I also checked that the hotel total and class values entered the evidence tables with the correct period and unit. This review was not a repeat of the data engineer's work. It was a second interpretation test: could another member understand the definition, locate the source and reproduce the comparison without relying on memory? Finally, I helped keep the wording aligned with what the evidence can support, including the difference between association, composition and causation.
+
+18
+00:12:39,590 --> 00:13:18,850
+We evaluated the project against four criteria. The data criterion passed because the panel contains thirty consecutive quarters with complete core values. Traceability passed because the source manifest, data dictionary and observation tables identify files and source cells. Reproducibility passed because the notebook and scripts rebuild the panel and figures, and the dashboard uses the same processed tables. Communication passed because each figure states its measure, unit and reference, and the report explains the design choices and limitations.
+
+19
+00:13:18,850 --> 00:13:58,060
+My main personal lesson is that the denominator is part of the analysis. A monthly hotel average can appear reasonable, yet it may not reproduce the official quarterly rate. I also learned that reproducibility is not only a final technical check. It begins when files are named and sources are recorded. At the team level, we learned that clear ownership and cross-review help separate good-looking outputs from verified ones. A useful next step would be to add visitor expenditure, length of stay and retail volume measures so that price and mix can be separated more directly.
+
+20
+00:13:58,060 --> 00:14:30,040
 To close, Macao's recovery is broad in aggregate but uneven in structure. Visitor demand and hotel use are close to their 2019 average, while retail remains lower on that benchmark. The source-market, hotel-class and retail-category views show where the aggregate result hides important differences. The project's contribution is a traceable and reproducible comparison, not a causal claim. Thank you for watching my project story.

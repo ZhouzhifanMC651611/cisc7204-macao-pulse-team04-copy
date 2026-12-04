@@ -1,0 +1,47 @@
+[
+  {
+    "slide": 1,
+    "title": "Macao Pulse: Final Project Walkthrough",
+    "text": "This is the final project walkthrough for Macao Pulse. It shows how the team collected official statistics, cleaned changing workbook layouts, built a validated quarterly panel, analysed the recovery evidence and produced the final visual story. All charts in this demonstration use the actual project results."
+  },
+  {
+    "slide": 2,
+    "title": "Data Collection: 242 Archived Releases",
+    "text": "Data collection begins with four DSEC series. The snapshot contains ninety monthly visitor releases, ninety monthly hotel releases, thirty quarterly hotel comparison releases and thirty quarterly retail releases. The source manifest records each URL, release identifier, download time, byte count and checksum. The raw workbooks stay unchanged, so every processed value can be checked against its original publication."
+  },
+  {
+    "slide": 3,
+    "title": "Data Wrangling: Content-Based Extraction",
+    "text": "The main wrangling challenge is that DSEC workbooks change between XLS and XLSX and do not keep every table in a fixed position. The preparation function opens the archived release, finds the relevant sheet, locates the reporting period from the heading, extracts the rate block and checks the expected classes. It also stores the workbook, worksheet and source-cell reference. This makes layout changes auditable and allows another analyst to reproduce the extraction."
+  },
+  {
+    "slide": 4,
+    "title": "Validation: A Common 30-Quarter Panel",
+    "text": "After extraction, the project validates the common panel before drawing any chart. The panel contains thirty consecutive quarters from 2019Q1 through 2026Q2. Monthly visitor counts are summed to quarters. Hotel occupancy uses the official quarterly rate, and retail remains at its published quarterly frequency. Endpoint assertions also pass: 9,730,542 arrivals, 88.6 percent occupancy and MOP 17,964 million retail."
+  },
+  {
+    "slide": 5,
+    "title": "Analysis: Normalize Against the Right Baseline",
+    "text": "The analysis uses two explicit benchmarks. The primary index divides each quarterly value by the indicator's four-quarter 2019 average and sets that baseline to one hundred. A second index divides each observation by the same quarter in 2019, controlling for seasonal position. Keeping both prevents a convenient denominator from becoming an undeclared assumption. The resulting output retains the original values, units and metadata needed to interpret the comparison."
+  },
+  {
+    "slide": 6,
+    "title": "Visualization: The Actual Cross-Sector Result",
+    "text": "Figure one shows the actual cross-sector recovery paths. All three indicators reached their sample minimum in 2020Q2, but their later paths differ. Retail first crossed its 2019 average in 2021Q2, visitor arrivals in 2025Q1 and hotel occupancy in 2026Q1. By 2026Q2 the indices are 98.8 for arrivals, 97.6 for hotel occupancy and 93.1 for retail. The chart supports a timing comparison with the reversals visible."
+  },
+  {
+    "slide": 7,
+    "title": "Data Storytelling: Look Inside the Aggregate",
+    "text": "The remaining figures move from the aggregate to the structure underneath it. The visitor heatmap compares selected source markets with their matching 2019 quarters. The hotel chart compares each star class with its own baseline, where the two-star and three-star groups move in opposite directions. The retail ranking shows leather goods and jewellery far above their 2019Q2 level while adult clothing remains much lower. The categories are not additive shares, so the charts describe uneven composition rather than causal effects."
+  },
+  {
+    "slide": 8,
+    "title": "Reproducibility: Notebook, Code and Outputs",
+    "text": "The project is reproducible from the archive. The notebook rebuilds the quarterly panel and documents Cairo's five visual-quality checks after each figure. The preparation and plotting scripts regenerate all four editable PNG and PDF figures. The README gives the environment, installation, run commands and expected verification values. The source workbook, processed table, final figure and written interpretation remain linked."
+  },
+  {
+    "slide": 9,
+    "title": "A Traceable Answer",
+    "text": "The final answer is that Macao's aggregate recovery is broad, but the recovery structure is uneven. The project demonstrates data collection through provenance, wrangling through content-aware extraction, analysis through explicit indices and visualization through evidence-led comparison. The strongest outcome is the traceable path from official releases to final conclusions. The project remains descriptive and does not claim a causal visitor effect."
+  }
+]
