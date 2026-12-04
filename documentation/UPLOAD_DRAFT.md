@@ -13,7 +13,7 @@ activities. Use the group shown under the signed-in student's name
 
 ## Individual video requirement check
 
-- Main video: 14:30.0, so it is within the required 10-15 minute range.
+- Main video: 14:36.4, so it is within the required 10-15 minute range.
 - Individual contributions: the clearly labelled section on slides 12-17 lasts
   5:00.5 (about 07:39-12:40) and covers WP4 hotel analysis, the data workflow cross-review, data
   collection, wrangling, rate selection, Figure 3, challenges and deliverables.

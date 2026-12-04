@@ -12,7 +12,7 @@ Deadline: **5 December 2026, 23:00 Macao time**
 | 报告 | PDF，不超过 50 页，文件名 `cisc7204-Class_L-Team_04-FinalReport.pdf` | 34 页，含封面、目录、背景、目标、进度、任务、分工、结果、个人贡献、反思、手册、参考文献与附录 |
 | PPT | PPTX，不超过 30 张，文件名 `cisc7204-Class_L-Team_04-FinalPPT.pptx` | 24 张，含团队介绍、研究设计、四组结果、Cairo 可视化检查、分工、个人贡献、评价、学习和项目视频链接 |
 | 项目归档 | ZIP，文件名 `cisc7204-Class_L-Team_04-FinalProjectArchive.zip` | 70.10 MB，含 README、240 个 DSEC 原始工作簿、2 个目录文件、处理表、Notebook、脚本、图表、Dashboard、报告、PPT 和 4 分 53 秒最终项目演示视频 |
-| 个人视频 | MP4，10-15 分钟，文件名 `cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4`；其中约 5 分钟介绍本人任务与贡献；展示不超过 5 分钟的项目演示视频 URL | 14 分 30.0 秒，1920x1080，H.264 + AAC + 英文字幕；第 12–17 页为明确标注的 5 分钟个人贡献章节（合计 5 分 00.5 秒）；PPT 展示 4 分 53 秒最终项目演示 URL |
+| 个人视频 | MP4，10-15 分钟，文件名 `cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4`；其中约 5 分钟介绍本人任务与贡献；展示不超过 5 分钟的项目演示视频 URL | 14 分 36.4 秒，1920x1080，H.264 + AAC + 英文字幕；第 12–17 页为明确标注的 5 分钟个人贡献章节（合计 5 分 00.5 秒）；最后一页直接展示 4 分 53 秒最终项目演示的完整 URL |
 | 作品集论坛 | 公开作品集网址、项目仓库网址、约 200 字反思 | 帖子正文已准备；仓库和反思写在下方 |
 | 项目合作论坛 | 团队、小组、个人贡献及截图 | 已准备个人贡献帖内容；最终发帖前需确认 |
 
@@ -72,7 +72,7 @@ https://zhouzhifanmc651611.github.io/cisc7204-macao-pulse-team04-copy/
   contributions in the context of the previous 10-minute sharing
 - Required project demo: show a public video URL no longer than 5 minutes
 - Prepared file: `cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4`
-- Check: 14 minutes 30.0 seconds; H.264 video; 1920 x 1080; 30 fps; AAC audio;
+- Check: 14 minutes 36.4 seconds; H.264 video; 1920 x 1080; 30 fps; AAC audio;
   embedded English subtitles.
 - Contribution section: slides 12-17, labelled `5-MINUTE CONTRIBUTION SECTION`,
   running from 07:39 to 12:40 and totaling 5 minutes 0.5 seconds. It covers data collection and source control,
