@@ -13,12 +13,14 @@ activities. Use the group shown under the signed-in student's name
 
 ## Individual video requirement check
 
-- Main video: 14:36.4, so it is within the required 10-15 minute range.
-- Individual contributions: the clearly labelled section on slides 12-17 lasts
-  5:00.5 (about 07:39-12:40) and covers WP4 hotel analysis, the data workflow cross-review, data
+- Main video: 14:57.8, so it is within the required 10-15 minute range.
+- Project segment: the first 14 slides run to about 09:48.
+- Individual contributions: the clearly labelled section on slides 15-20 lasts
+  5:09.9 (about 09:48-14:58) and covers WP4 hotel analysis, the data workflow cross-review, data
   collection, wrangling, rate selection, Figure 3, challenges and deliverables.
 - Final project demo URL shown in the PPT: 4:53, so it is shorter than 5 minutes.
 - Format: MP4, 1920x1080, H.264, AAC, 30 fps and embedded English subtitles.
+- Narration: female AI voice (`en-US-EmmaMultilingualNeural`).
 
 ## Public links
 

@@ -19,7 +19,7 @@ the final report and the final presentation.
 - **GitHub repository:** [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy)
 - **Final technical project demonstration (4:53):**
   [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Team04-FinalDemo.mp4](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Team04-FinalDemo.mp4)
-- **Zhou Zhifan individual story video (14:36):**
+- **Zhou Zhifan individual story video (14:57, female narration):**
   [https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4](https://github.com/ZhouzhifanMC651611/cisc7204-macao-pulse-team04-copy/blob/main/project_media/cisc7204-Class_L-Team_04-MC651611-FinalStory.mp4)
 
 The repository and videos are public. The final demo and its source narration
